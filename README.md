@@ -8,7 +8,7 @@
 - scikit-learn
 - matplotlib
 - pandas
-##代码说明：
+## 代码说明：
 - data_loader.py	加载图像、归一化、展平、划分训练/验证/测试集
 - mlp_model.py	MLP 模型定义（前向传播、反向传播、训练、保存/加载权重）
 - hyperparam_search.py 网格搜索超参数
